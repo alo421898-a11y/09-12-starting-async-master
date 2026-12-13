@@ -11,24 +11,23 @@
 
 // your code
 function withdraw(balance, amount) {
-    return new Promise((resolve,reject) => {
-        if(balance>amount){
-            setTimeout( resolve("New balance"+`${balance-amount}` ), 100);
-        }else{
-            setTimeout(reject(new Error( "Not enough money")), 100);
-        }
-    })
-
-    
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      if (amount <= balance) {
+        resolve(`New balance: ${balance - amount}`);
+      } else {
+        reject(new Error("Not enough money"));
+      }
+    }, 100);
+  });
 }
 
+withdraw(100, 30)
+  .then((value) => console.log(value))
+  .catch((e) => console.log("Error: " + e.message))
+  .finally();
 
 withdraw(100, 150)
-.then(console.log)
-.catch((e)=>console.log(e.message))
-.finally();
-
-withdraw(100, 30)
-.then(console.log)
-.catch((e)=>console.log(e.message))
+  .then((value) => console.log(value))
+  .catch((e) => console.log("Error: " + e.message))
 .finally();

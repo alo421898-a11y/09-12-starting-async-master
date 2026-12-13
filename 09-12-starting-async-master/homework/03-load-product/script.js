@@ -18,6 +18,6 @@ function loadProduct() {
 // your code
 console.log("Loading product...");
 loadProduct()
-.then((c)=>console.log(c.name +c.price))
+.then((c)=>console.log(`${c.name} costs ${c.price}`))
 .catch()
 .finally();

@@ -18,15 +18,13 @@ function delay(ms) {
 }
 
 // your code
-delay(200)
-.then(()=>{
-  console.log('red')
-return delay(300)})
+console.log('red');
+
+delay(300)
 .then(()=>{
   console.log('Yellow')
 return delay(300)})
 .then(()=>{
-  console.log('Green')
-return delay(300)})
+  console.log('Green')})
 .catch((e)=>console.log(e.message))
 .finally();

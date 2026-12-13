@@ -28,7 +28,7 @@ function loadData(shouldFail) {
 const shouldFail = true;
 
 // your code
-loadData(true)
+loadData(shouldFail)
 .then((v)=>console.log(v))
 .catch((e)=>console.log("Error: " + e.message))
-.finally();
+.finally(()=> console.log("Finished"));

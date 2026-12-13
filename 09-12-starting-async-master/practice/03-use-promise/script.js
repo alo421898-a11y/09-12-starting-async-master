@@ -16,7 +16,8 @@ function loadUser() {
 }
 
 // your code
+console.log("Loading...");
 loadUser()
-.then((c)=>console.log(c.name))
+.then((c)=>console.log("User: " +c.name))
 .catch()
 .finally();

@@ -16,9 +16,9 @@ const mouse = { name: "Mouse", inStock: false };
 function buyProduct(product) {
     return new Promise((resolve,reject) => {
         if(product.inStock){
-            setTimeout( resolve("Bought " ), 100);
+            setTimeout( resolve(`Bought ${product.name}` ), 100);
         }else{
-            setTimeout(reject(new Error( "out of stock")), 100);
+            setTimeout(reject(new Error( `${product.name} is out of stock`)), 100);
         }
     })
 
@@ -27,11 +27,11 @@ function buyProduct(product) {
 
 
 buyProduct(keyboard)
-.then(console.log)
+.then(console.log(value))
 .catch((e)=>console.log(e.message))
 .finally();
 
 buyProduct(mouse)
-.then(console.log)
+.then(console.log(value))
 .catch((e)=>console.log(e.message))
 .finally();

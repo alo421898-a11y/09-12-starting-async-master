@@ -10,13 +10,14 @@
 // Hello
 
 // your code
-function wait(ms) {
+function wait(ms, value) {
   return new Promise((resolve) => {
-    setTimeout(resolve("Hello"), ms);
+    setTimeout(() => resolve(value), ms);
   });
 }
+
 console.log('Waiting...');
-wait(300)
-.then((v)=>console.log(v))
-.catch((e)=>console.log(e.message))
+wait(300, "Hello")
+  .then((v) => console.log(v))
+  .catch((e) => console.log(e.message))
 .finally();

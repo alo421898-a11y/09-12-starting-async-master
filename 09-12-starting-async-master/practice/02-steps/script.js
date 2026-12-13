@@ -15,9 +15,9 @@
 
 // your code
 console.log('step 1');
-setTimeout(()=>console.log('step 2'),1);
-setTimeout(()=>console.log('step 3'),2);
-setTimeout(()=>console.log('done'),3);
+setTimeout(()=>console.log('step 2'),100);
+setTimeout(()=>console.log('step 3'),200);
+setTimeout(()=>console.log('done'),300);
 
 setTimeout(()=>{
     console.log('step 1');

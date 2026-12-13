@@ -18,16 +18,16 @@ function delay(ms) {
 }
 
 // your code
+console.log("A");
+
 delay(200)
-.then(()=>{
-  console.log('A')
-return delay(200)})
-.then(()=>{
-  console.log('B')
-return delay(200)})
-.then(()=>{
-  console.log('C')
-return delay(200)})
-.catch((e)=>console.log(e.message))
-.finally();
+  .then(() => {
+    console.log("B");
+    return delay(200);
+  })
+  .then(() => {
+    console.log("C");
+  })
+  .catch((e) => console.log(e.message))
+  .finally();
 

@@ -21,7 +21,7 @@ setTimeout(()=>{
         console.log('1');
         setTimeout(()=>{
             console.log('Go!');
-        })
-    })
-})
+        },100);
+    },100);
+},100);
 
